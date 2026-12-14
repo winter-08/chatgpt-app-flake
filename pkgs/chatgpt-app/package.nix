@@ -40,7 +40,7 @@
 
 let
   pname = "chatgpt-app";
-  version = "26.1209.41427";
+  version = "26.1212.21740";
 
   # Official Linux assets from https://learn.chatgpt.com/docs/linux/linux-app.
   # Upstream only publishes mutable "latest" URLs, so the pinned hash below is
@@ -50,11 +50,11 @@ let
   sources = {
     x86_64-linux = fetchurl {
       url = "${baseUrl}/chatgpt_amd64.deb";
-      hash = "sha256-9bFkk/bZ5cVVPviJazPfDib4EBFiZgt1mCgL5cn4KVA=";
+      hash = "sha256-ePp5Ab63Z5Z5+FVLkMI1cdOhSZKKdr3UfPOWkzDHGZc=";
     };
     aarch64-linux = fetchurl {
       url = "${baseUrl}/chatgpt_arm64.deb";
-      hash = "sha256-XslMM752bREAX/e3koqalHwIrMcsR7t//wjHO3nDm5s=";
+      hash = "sha256-5iffhmT+kfrS/G8srIH1+QQ8iQW00egxbtgchXpdVWQ=";
     };
   };
 
